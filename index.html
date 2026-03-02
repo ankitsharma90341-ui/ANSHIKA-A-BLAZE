@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A BLAZE — Premium gym supplements for explosive performance, unstoppable endurance, and rapid recovery. Ignite your inner beast.">
+    <title>A BLAZE — Ignite Your Inner Beast</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== LOADING SCREEN ===================== -->
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="loader-flame"></div>
+            <span class="loader-brand">A BLAZE</span>
+            <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <nav id="navbar" class="navbar">
+        <a href="#" class="nav-logo">A<span> BLAZE</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#cta" class="nav-cta">Get Started</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="hero" class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content" data-parallax="0.3">
+            <p class="hero-tag reveal-text">PREMIUM PERFORMANCE FUEL</p>
+            <h1 class="hero-title">
+                <span class="reveal-text" style="animation-delay:0.2s">IGNITE YOUR</span>
+                <span class="highlight reveal-text" style="animation-delay:0.4s">INNER BEAST</span>
+            </h1>
+            <p class="hero-subtitle reveal-text" style="animation-delay:0.6s">Unleash explosive power, relentless endurance, and rapid recovery with A BLAZE — the supplement engineered for champions.</p>
+            <div class="hero-buttons reveal-text" style="animation-delay:0.8s">
+                <a href="#products" class="btn btn-primary glow-btn">Shop Now</a>
+                <a href="#about" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image reveal-text" style="animation-delay:0.6s" data-parallax="-0.2">
+            <img src="product-main.png" alt="A BLAZE Pre-Workout Supplement" />
+            <div class="hero-image-glow"></div>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image scroll-reveal">
+                    <img src="product-secondary.png" alt="A BLAZE Product" />
+                    <div class="about-image-badge">
+                        <span class="badge-number">100%</span>
+                        <span class="badge-text">Pure Formula</span>
+                    </div>
+                </div>
+                <div class="about-content scroll-reveal">
+                    <p class="section-tag">WHY A BLAZE?</p>
+                    <h2 class="section-title">Engineered for <span class="highlight">Better Health</span> & Peak Performance</h2>
+                    <p class="about-text">A BLAZE is more than a supplement — it's a lifestyle revolution. Our scientifically-backed formulas deliver maximum bioavailability, clinically-dosed ingredients, and zero artificial fillers. Every scoop is designed to push you past your limits.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-target="50">0</span><span class="stat-suffix">K+</span>
+                            <span class="stat-label">Athletes Trust Us</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="12">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Premium Products</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span>
+                            <span class="stat-label">Customer Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FEATURES SECTION ===================== -->
+    <section id="features" class="features section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-tag">WHAT SETS US APART</p>
+                <h2 class="section-title">Unlock <span class="highlight">Superhuman</span> Performance</h2>
+            </div>
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card glass-card scroll-reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M32 4L36 20H52L39 30L43 46L32 36L21 46L25 30L12 20H28L32 4Z" fill="currentColor"/></svg>
+                    </div>
+                    <h3>Raw Strength</h3>
+                    <p>Amplify muscle power with our cutting-edge creatine and amino acid complex. Lift heavier, break records.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card glass-card scroll-reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M32 6C18.7 6 8 16.7 8 30s10.7 24 24 24 24-10.7 24-24S45.3 6 32 6zm0 4c11 0 20 9 20 20s-9 20-20 20S12 41 12 30s9-20 20-20zm-2 8v14l10 6 2-3.4-8-4.8V18h-4z" fill="currentColor"/></svg>
+                    </div>
+                    <h3>Iron Endurance</h3>
+                    <p>Push through plateaus with sustained energy release. No crashes, no jitters — just pure, lasting fuel.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card glass-card scroll-reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M32 8C22 8 14 16 14 26c0 14 18 30 18 30s18-16 18-30C50 16 42 8 32 8zm0 24c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8z" fill="currentColor"/></svg>
+                    </div>
+                    <h3>Rapid Recovery</h3>
+                    <p>Rebuild muscle fibers faster with our advanced BCAA & glutamine matrix. Come back stronger every session.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="feature-card glass-card scroll-reveal">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M32 4l6 12 14 2-10 10 2 14-12-6-12 6 2-14L12 18l14-2 6-12z" fill="currentColor"/></svg>
+                    </div>
+                    <h3>Performance Boost</h3>
+                    <p>Elevate focus, reaction time, and mind-muscle connection with our nootropic-enhanced formulas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PRODUCT SHOWCASE ===================== -->
+    <section id="products" class="products section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-tag">OUR ARSENAL</p>
+                <h2 class="section-title">The <span class="highlight">A BLAZE</span> Product Line</h2>
+            </div>
+            <div class="products-grid">
+                <div class="product-card glass-card scroll-reveal">
+                    <div class="product-image-wrap">
+                        <img src="product-main.png" alt="A BLAZE Inferno Pre-Workout">
+                        <div class="product-badge">BESTSELLER</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Inferno Pre-Workout</h3>
+                        <p>Explosive energy & laser focus for the most intense training sessions.</p>
+                        <div class="product-meta">
+                            <span class="product-price">$49.99</span>
+                            <a href="#" class="btn btn-sm btn-primary glow-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card glass-card scroll-reveal">
+                    <div class="product-image-wrap">
+                        <img src="product-secondary.png" alt="A BLAZE Titan Whey Protein">
+                        <div class="product-badge new">NEW</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Titan Whey Protein</h3>
+                        <p>25g pure isolate protein per scoop for unstoppable muscle growth.</p>
+                        <div class="product-meta">
+                            <span class="product-price">$59.99</span>
+                            <a href="#" class="btn btn-sm btn-primary glow-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card glass-card scroll-reveal">
+                    <div class="product-image-wrap">
+                        <img src="product-main.png" alt="A BLAZE Phoenix Recovery">
+                        <div class="product-badge hot">HOT</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Phoenix Recovery</h3>
+                        <p>Advanced BCAA & glutamine blend for rapid muscle repair & recovery.</p>
+                        <div class="product-meta">
+                            <span class="product-price">$44.99</span>
+                            <a href="#" class="btn btn-sm btn-primary glow-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-tag">REAL RESULTS</p>
+                <h2 class="section-title">What <span class="highlight">Athletes</span> Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card glass-card scroll-reveal">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"A BLAZE Inferno is the only pre-workout that doesn't crash me. I PR'd on bench press three weeks in a row. This stuff is absolutely insane."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JR</div>
+                        <div>
+                            <strong>Jake Robinson</strong>
+                            <span>Competitive Powerlifter</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card scroll-reveal">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Recovery used to take me 3 days. With Phoenix Recovery, I'm back in the gym in 24 hours. A BLAZE changed the game for me completely."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div>
+                            <strong>Sarah Mitchell</strong>
+                            <span>CrossFit Athlete</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card scroll-reveal">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The Titan Whey tastes incredible and mixes like a dream. 25g of pure isolate? No bloating? I'm a customer for life. Best protein I've ever used."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MK</div>
+                        <div>
+                            <strong>Marcus King</strong>
+                            <span>Men's Physique Competitor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PRICING SECTION ===================== -->
+    <section id="pricing" class="pricing section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <p class="section-tag">INVEST IN YOUR GAINS</p>
+                <h2 class="section-title">Choose Your <span class="highlight">Battle Plan</span></h2>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card glass-card scroll-reveal">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <p class="pricing-desc">Perfect for beginners</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span><span class="price">29</span><span class="period">/mo</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>1 Product of Choice</li>
+                        <li>Free Shaker Bottle</li>
+                        <li>Workout Guide PDF</li>
+                        <li>Email Support</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Get Started</a>
+                </div>
+                <div class="pricing-card glass-card featured scroll-reveal">
+                    <div class="pricing-popular">MOST POPULAR</div>
+                    <div class="pricing-header">
+                        <h3>Beast Mode</h3>
+                        <p class="pricing-desc">For serious athletes</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span><span class="price">59</span><span class="period">/mo</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>3 Products of Choice</li>
+                        <li>Premium Shaker Kit</li>
+                        <li>Custom Workout Plan</li>
+                        <li>Priority Support</li>
+                        <li>10% Monthly Discount</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-block glow-btn">Go Beast Mode</a>
+                </div>
+                <div class="pricing-card glass-card scroll-reveal">
+                    <div class="pricing-header">
+                        <h3>Legend</h3>
+                        <p class="pricing-desc">For elite performers</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span><span class="price">99</span><span class="period">/mo</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>All Products Included</li>
+                        <li>Limited Edition Merch</li>
+                        <li>1-on-1 Coaching Call</li>
+                        <li>VIP Community Access</li>
+                        <li>20% Lifetime Discount</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Go Legend</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA SECTION ===================== -->
+    <section id="cta" class="cta section">
+        <div class="cta-bg-shapes">
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content scroll-reveal">
+                <p class="section-tag">ARE YOU READY?</p>
+                <h2 class="cta-title">UNLEASH THE POWER<br>WITH <span class="highlight">A BLAZE</span></h2>
+                <p class="cta-subtitle">Join 50,000+ athletes who have already made the switch. Your transformation starts now.</p>
+                <div class="cta-buttons">
+                    <a href="#products" class="btn btn-primary btn-lg glow-btn">Shop Now</a>
+                    <a href="#pricing" class="btn btn-outline btn-lg">View Plans</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">A<span> BLAZE</span></a>
+                    <p>Premium performance fuel for athletes who refuse to settle for ordinary.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">Pre-Workout</a></li>
+                        <li><a href="#">Protein</a></li>
+                        <li><a href="#">Recovery</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 A BLAZE. All rights reserved. Fuel your fire.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
